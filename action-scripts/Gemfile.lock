@@ -141,7 +141,7 @@ DEPENDENCIES
   octokit (~> 10.0)
   pry (~> 0.16, >= 0.16.1)
   rspec (~> 3.13, >= 3.13.2)
-  rubocop (~> 1.92, >= 1.92.3)
+  rubocop (~> 1.93)
   rubocop-rspec (~> 3.11)
   thor (~> 1.5)
   vcr (~> 6.4, >= 6.4.1)
